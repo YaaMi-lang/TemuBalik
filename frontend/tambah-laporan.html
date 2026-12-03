@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buat laporan barang hilang atau ditemukan di TemuBalik.">
+    <title>Tambah Laporan - TemuBalik</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">Temu<span>Balik.</span></a>
+
+            <nav class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#laporan">Laporan Barang</a>
+                <a href="index.html#kategori">Kategori</a>
+            </nav>
+
+            <a href="tambah-laporan.html" class="btn btn-outline">
+                Buat Laporan
+            </a>
+        </div>
+    </header>
+
+
+    <!-- FORM SECTION -->
+    <main class="form-page container">
+
+        <div class="form-heading">
+            <a href="index.html" class="back-link">
+                &larr; Kembali ke Beranda
+            </a>
+
+            <span class="eyebrow">FORMULIR LAPORAN</span>
+
+            <h1>Bagikan informasi barang.</h1>
+
+            <p>
+                Isi informasi berikut dengan jelas agar barang yang hilang
+                atau ditemukan lebih mudah dikenali.
+            </p>
+        </div>
+
+
+        <form class="report-form" id="report-form">
+
+            <div class="form-group">
+                <label for="jenis">Jenis Laporan</label>
+
+                <select id="jenis" name="jenis" required>
+                    <option value="">Pilih jenis laporan</option>
+                    <option value="hilang">Saya kehilangan barang</option>
+                    <option value="ditemukan">Saya menemukan barang</option>
+                </select>
+            </div>
+
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="nama">Nama Barang</label>
+
+                    <input
+                        type="text"
+                        id="nama"
+                        name="nama"
+                        placeholder="Contoh: Dompet Kulit Hitam"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="kategori">Kategori</label>
+
+                    <select id="kategori" name="kategori" required>
+                        <option value="">Pilih kategori</option>
+                        <option value="Elektronik">Elektronik</option>
+                        <option value="Dokumen">Dokumen</option>
+                        <option value="Aksesori">Aksesori</option>
+                        <option value="Lainnya">Lainnya</option>
+                    </select>
+                </div>
+            </div>
+
+
+            <div class="form-group">
+                <label for="deskripsi">Deskripsi Barang</label>
+
+                <textarea
+                    id="deskripsi"
+                    name="deskripsi"
+                    rows="4"
+                    placeholder="Jelaskan ciri-ciri barang, warna, merek, atau informasi lainnya..."
+                    required
+                ></textarea>
+            </div>
+
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="lokasi">Lokasi Kejadian</label>
+
+                    <input
+                        type="text"
+                        id="lokasi"
+                        name="lokasi"
+                        placeholder="Contoh: Area Perpustakaan"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="tanggal">Tanggal Kejadian</label>
+
+                    <input
+                        type="date"
+                        id="tanggal"
+                        name="tanggal"
+                        required
+                    >
+                </div>
+            </div>
+
+
+            <div class="form-group">
+                <label for="kontak">Nomor Kontak</label>
+
+                <input
+                    type="tel"
+                    id="kontak"
+                    name="kontak"
+                    placeholder="Contoh: 081234567890"
+                    required
+                >
+
+                <small>
+                    Gunakan nomor yang dapat dihubungi oleh pemilik atau penemu barang.
+                </small>
+            </div>
+
+
+            <div class="form-note">
+                <strong>Periksa kembali laporanmu.</strong>
+                <p>
+                    Pastikan informasi yang dimasukkan benar dan tidak
+                    mencantumkan data pribadi yang tidak diperlukan.
+                </p>
+            </div>
+
+
+            <div class="form-actions">
+                <a href="index.html" class="btn btn-secondary">
+                    Batal
+                </a>
+
+                <button type="submit" class="btn btn-primary">
+                    Kirim Laporan
+                </button>
+            </div>
+
+        </form>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo">Temu<span>Balik.</span></a>
+            <p>Mempertemukan kembali barang dengan pemiliknya.</p>
+            <span>&copy; 2026 TemuBalik. All rights reserved.</span>
+        </div>
+    </footer>
+
+</body>
+</html>
